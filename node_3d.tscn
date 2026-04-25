@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://cu00hqp8hr8jt"]
+
+[node name="Node3D" type="Node3D" unique_id=297210240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3305714, 0.434129)
